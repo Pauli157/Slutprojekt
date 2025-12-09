@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ReceptGuiden</title>
+  <!-- Länkar till CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+<!-- Header -->
+<header class="header">
+  <!-- Titel på sidan -->
+  <h1>ReceptGuiden</h1>
+  <!-- Kort tagline -->
+  <p class="tagline">Vad vill du äta idag?</p>
+  <!-- Sökruta med knapp -->
+  <div class="search-container">
+    <!-- Textfält där användaren skriver sin sökning -->
+    <input id="searchInput" type="text" placeholder="Sök..." />
+    <!-- Knapp som triggar sökningen -->
+    <button id="searchBtn">Sök</button>
+  </div>
+  <!-- Hjälptext under sökfältet -->
+  <small class="help-text">Sök på maträtt eller ingrediens</small>
+</header>
+
+<!-- Huvudsektion där sökresultaten visas -->
+<main>
+  <section id="resultsSection" class="hidden">
+    <!-- Rad ovanför resultat: titel + sortering -->
+    <div class="results-header">
+      <!-- Rubrik som visar antal resultat -->
+      <h2 id="resultsTitle"></h2>
+
+      <!-- Sorteringskontroll -->
+      <div class="sort-container">
+        <label for="sortSelect">Sortera:</label>
+        <select id="sortSelect">
+          <option value="az">A–Ö</option>
+          <option value="za">Ö–A</option>
+        </select>
+      </div>
+    </div>
+
+    <!-- Grid för receptkort -->
+    <div id="resultsGrid" class="grid"></div>
+  </section>
+</main>
+
+<!-- JavaScript -->
+<script src="js/app.js"></script>
+</body>
+</html>
