@@ -71,8 +71,8 @@ body {
 .grid {
   display: grid;
   gap: 20px; /* mellanrum mellan korten */
-  padding: 20px; /* Responsivt grid som anpassar antal kolumner efter skärmstorlek */
-  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  padding: 20px;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); /* Responsivt grid som anpassar antal kolumner efter skärmstorlek */
 }
 
 /* Enskilt receptkort */
